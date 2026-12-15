@@ -79,7 +79,7 @@ Les **règles d'agrégation** traduisent des hypothèses agronomiques :
 - entre effets **non létaux**, on fait une **somme pondérée**, comme chez Holzkämper et al. (2013) ;
 - entre un bloc létal et un bloc non létal, on fait le **produit**, en considérant que les effets non létaux s'appliquent à la part de culture qui a survécu.
 
-Le GICS vaut 0 si la culture n'atteint pas la fin de son cycle. Dans la version adoptée par DESTIAG, l'indice global est la moyenne des cinq indices de phase, chacun pesant 0,2 (Perez, 2026a).
+Le GICS vaut 0 si la culture n'atteint pas la fin de son cycle. Dans la version adoptée par DESTIAG, l'indice global est la moyenne des cinq indices de phase, chacun pesant 0,2 (Perez, 2026a). Certains constats justifient le réapprentissage de l'agrégation, comme Otegui & Slafer (2004) qui décrivent que le rendement est bien plus lié au nombre de grains par m² (fixé autour de la floraison) qu'au poids moyen du grain (fixé pendant le remplissage), ou encore que les effets les plus lourds sont observés quand le stress tombe entre le début de la méiose et le début de la formation du grain (Westgate & Thomson Grant 1989).
 
 ### 3.3 Résultats et analyse de sensibilité
 
@@ -176,7 +176,7 @@ Quatre enseignements ressortent :
 
 1. **Le GICS irrigué est presque constant**, proche de 1. En retirant le stress hydrique, on retire la principale source de variabilité de l'indice. Il est donc peu informatif pour le maïs irrigué.
 2. **Le GICS non irrigué capte le sens des variations mais en sous-estime l'amplitude**, d'où une pente nettement supérieure à 1. L'analyse montre que **la normalisation élimine presque toute la variabilité interannuelle des indicateurs bruts**. C'est cohérent avec la forte sensibilité aux fonctions de normalisation déjà relevée par Caubel et al. (2015).
-3. **Le stress thermique est sous-estimé.** Les seuils de 35 à 36 °C semblent trop élevés, alors que la croissance du maïs diminue dès 31 °C environ. Cela explique en partie pourquoi le GICS ne voit pas l'année 2022.
+3. **Le stress thermique est sous-estimé.** Le stress thermique est sous-estimé. Les indicateurs de chaleur ne se déclenchent qu'au-delà de 35-36 °C, alors que la croissance du maïs diminue dès environ 31 °C. En 2022, année de sécheresse et de fortes chaleurs, ils restent proches de 1 (pas de stress) autour de la floraison. Le GICS non irrigué capte la sécheresse, mais baisse beaucoup moins que le rendement. Le GICS irrigué, qui ne tient pas compte du stress hydrique, ne réagit pas du tout et augmente même légèrement, alors que le rendement irrigué chute (Thomazeau, 2026). De plus, une température moyenne de 27 °C (maximum de 30 °C) pendant le remplissage raccourcit la durée de remplissage (surtout documenté sur blé). Un indicateur de chaleur cumulée ou moyenne pourrait compléter le comptage de jours au-dessus d'un seuil. (Barnabás, 2007)
 4. **Plusieurs facteurs de rendement manquent.** Le cas de 2016 l'illustre : asphyxie racinaire liée à l'excès d'eau au printemps, enchaînement d'un stress froid et humide puis d'un stress chaud et sec, et pression biotique (pyrale).
 
 Le stage relève aussi une limite statistique : les observations ne sont pas indépendantes, car elles présentent une autocorrélation spatiale et temporelle. Les p-valeurs sont donc optimistes.
@@ -263,3 +263,4 @@ Trois verrous ressortent cependant, et ils correspondent aux problématiques du 
 
 ### Autres sources
 - **Barnabás B, Jäger K, Fehér A. (2007)** The effect of drought and heat stress on reproductive processes in cereals. Plant Cell Environ. 2008 Jan;31(1):11-38. doi: 10.1111/j.1365-3040.2007.01727.x. Epub 2007 Oct 30. PMID: 17971069.
+- **Lucas Borrás, Gustavo A Slafer, Marı́a E Otegui (2004)** Seed dry weight response to source–sink manipulations in wheat, maize and soybean: a quantitative reappraisal, Field Crops Research, Volume 86, Issues 2–3, Pages 131-146, ISSN 0378-4290, https://doi.org/10.1016/j.fcr.2003.08.002.
