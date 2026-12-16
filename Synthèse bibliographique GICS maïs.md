@@ -143,7 +143,7 @@ La méthode de DESTIAG reprend directement ce cadre (Perez, 2026a) :
 Le GICS n'est pas censé prédire un rendement. Mais le rendement observé est la seule référence historique disponible à grande échelle pour juger si l'indicateur « voit » les bonnes et les mauvaises années. Deux travaux rappellent que le rendement agrège bien plus que le climat.
 
 **Brisson et al. (2010).** Ils analysent la stagnation des rendements du blé en France depuis le milieu des années 1990, en croisant statistiques, essais variétaux et modèles de culture.
-- Le **progrès génétique n'a pas ralenti** : il stagne entre 0,10 et 0,12 t ha⁻¹ an⁻¹.
+- Le **progrès génétique n'a pas ralenti** : il permet une augmentation du rendement de 0,10 à 0,12 t ha⁻¹ an⁻¹.
 - Il a été **en partie compensé par le climat**, avec plus de chaleur pendant le remplissage et des sécheresses à la montaison : effet estimé entre −0,02 et −0,05 t ha⁻¹ an⁻¹.
 - Depuis 2000, il est aussi freiné par des **causes agronomiques** : recul des légumineuses dans les rotations et baisse de la fertilisation azotée, jusqu'à −0,05 t ha⁻¹ an⁻¹.
 
